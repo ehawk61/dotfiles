@@ -1,0 +1,5 @@
+# local clone 
+nixpkgs
+
+# nixos-rebuild build 
+result
