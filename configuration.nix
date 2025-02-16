@@ -90,7 +90,8 @@
   services.sanoid = {
 	enable = true;
 	templates.backup = {
-		frequent_period = 5;
+		frequent_period = 15;
+		frequently = 10;
 		hourly = 36;
 		daily = 30; 
 		monthly = 3; 
@@ -150,6 +151,7 @@
   #   enable = true;
   #   enableSSHSupport = true;
   # };
+  programs.steam.enable = true;
 
   # List services that you want to enable:
   # Enable the OpenSSH daemon.
