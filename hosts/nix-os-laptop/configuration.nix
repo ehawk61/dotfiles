@@ -111,6 +111,7 @@
      extraGroups = [ "wheel" "networkmanager" "lp" ]; # Enable ‘sudo’ for the user.
      packages = with pkgs; [
        firefox
+       thunderbird-latest
        tree
        mutt
        kdePackages.kdeconnect-kde
@@ -121,6 +122,7 @@
        calibre
        w3m
        hut
+       
      ];
    };
 
