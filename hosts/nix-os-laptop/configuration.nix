@@ -137,6 +137,7 @@
      skanlite
      sane-backends
      epsonscan2
+     ntfs3g
      nvd
      obsidian
      python312Packages.python-lsp-server
