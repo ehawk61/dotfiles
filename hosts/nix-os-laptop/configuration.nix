@@ -116,9 +116,9 @@
        mutt
        kdePackages.kdeconnect-kde
        kdePackages.plasmatube
-       yakuake
+       kdePackages.yakuake
+       kdePackages.kate
        hugo
-       kate
        calibre
        w3m
        hut
@@ -134,7 +134,7 @@
      borgbackup
      git
      rclone
-     skanlite
+     kdePackages.skanlite
      sane-backends
      epsonscan2
      ntfs3g
