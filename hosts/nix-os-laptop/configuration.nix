@@ -110,40 +110,38 @@
      hashedPassword = "$6$/FsL1PpOQf5TbtDW$nOQrCbSOvXyMzvmOPtmwCdkbvgVslRWTZUwRdVrWNOe/CrVyegaWCe/nrxSwmQZj9F8iy7OTta.OJs/WqBEoV0";
      extraGroups = [ "wheel" "networkmanager" "lp" ]; # Enable ‘sudo’ for the user.
      packages = with pkgs; [
+       calibre
        firefox
-       thunderbird-latest
-       tree
-       mutt
+       hugo
+       hut
+       kdePackages.calligra
+       kdePackages.dragon
+       kdePackages.kate
        kdePackages.kdeconnect-kde
        kdePackages.plasmatube
+       kdePackages.skanlite
+       kdePackages.tokodon
        kdePackages.yakuake
-       kdePackages.kate
-       hugo
-       calibre
+       mutt
+       obsidian
+       python312Packages.python-lsp-server
+       thunderbird-latest
+       tree
        w3m
-       hut
-       
      ];
    };
 
   # List packages installed in system profile. To search, run:
   # $ nix search wget
    environment.systemPackages = with pkgs; [
-     vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
-     wget
      borgbackup
-     git
-     rclone
-     kdePackages.skanlite
-     sane-backends
      epsonscan2
-     ntfs3g
-     nvd
-     obsidian
-     python312Packages.python-lsp-server
-     kdePackages.dragon
-     kdePackages.calligra
-     kdePackages.tokodon
+     git
+     nil
+     rclone
+     sane-backends
+     vim
+     wget
      yaml-language-server
    ];
 
